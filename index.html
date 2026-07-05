@@ -88,7 +88,7 @@ body.menu-open .burger span:nth-child(3){transform:translateY(-6px) rotate(-45de
 /* mobile panel */
 .m-panel{position:fixed;inset:0;z-index:100;background:rgba(18,12,15,.92);backdrop-filter:blur(22px);
   display:flex;flex-direction:column;justify-content:center;gap:6px;padding:0 32px;
-  transform:translateX(106%);transition:transform .6s var(--ease-2);inset-inline-start:auto;inset-inline-end:0}
+  transform:translateX(106%);transition:transform .6s var(--ease-2);left:auto;right:0;width:min(82%,340px)}
 body.menu-open .m-panel{transform:translateX(0)}
 .m-panel a{font-family:'El Messiri';font-size:1.7rem;color:var(--ivory);padding:12px 0;border-block-end:1px solid var(--line-soft);
   opacity:0;transform:translateY(24px);transition:opacity .5s var(--ease),transform .5s var(--ease)}
